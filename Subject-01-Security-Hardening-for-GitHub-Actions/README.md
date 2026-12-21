@@ -1,3 +1,10 @@
+[![Hardened & Verified](https://shields.io)](https://github.com)
+[![Vulnerable / Failed](https://shields.io)](https://github.com)
+[![Watchdog Bot v4.0](https://shields.io)](https://github.com)
+[![Zero-Trust Architecture](https://shields.io)](https://github.com)
+
+---
+
 # Subject-01: Security Hardening for GitHub Actions
 
 > **Pillar:** `Pillar-23-GitHub-Actions-CICD-Pipeline-Hardening`  
