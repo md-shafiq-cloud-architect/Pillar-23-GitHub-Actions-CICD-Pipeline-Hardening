@@ -23,6 +23,10 @@ Modern CI/CD pipelines face critical risks including mutable action tag hijackin
 
 ## 2. Detailed Guard-by-Guard Architect X-Ray (`code_01` – `code_20`)
 
+<details>
+<summary><b>🔍 Click to Expand Complete 20-Guard Architect X-Ray Deep-Dive (code_01 – code_20)</b></summary>
+
+
 ### `code_01_workflow_action_sha_pin_auditor.py`
 * **Linked Source:** `Subject-01 -> Notes [1]`
 * **Threat Mitigated:** Mutable tag repointing (`@v4`, `@main`), where an upstream tag is silently moved to malicious code.
@@ -124,3 +128,5 @@ Modern CI/CD pipelines face critical risks including mutable action tag hijackin
 * **Mechanism & Invariants:** Mandates an explicit top-level `permissions` block and blocks `contents: write` or unapproved scopes.
 
 <!-- HARDENED & VERIFIED: 100% | VULNERABLE / FAILED: 0 -->
+
+</details>
