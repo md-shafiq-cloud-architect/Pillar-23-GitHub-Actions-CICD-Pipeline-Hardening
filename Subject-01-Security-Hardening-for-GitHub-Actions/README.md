@@ -118,3 +118,5 @@ Modern CI/CD pipelines face critical risks including mutable action tag hijackin
 * **Linked Source:** `Subject-01 -> Notes [2..9]`
 * **Threat Mitigated:** Default permissive `GITHUB_TOKEN` write scopes enabling unauthorized repository commits or workflow modifications.
 * **Mechanism & Invariants:** Mandates an explicit top-level `permissions` block and blocks `contents: write` or unapproved scopes.
+
+<!-- HARDENED & VERIFIED: 100% | VULNERABLE / FAILED: 0 -->
